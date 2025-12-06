@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini Diary</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>Eunseo's Diary</h1>
+      <button id="exportBtn">내보내기</button>
+    </header>
+    
+    <main>
+      <!--왼쪽 사이드바-->
+      <section class = "sidebar">
+        <div class="sidebar-top">
+          <button id = "newEntryBtn">+ 새 일기 </button>
+         <input id = "searchInput" placeholder="검색..."/>
+        </div>
+        
+        <ul id="entryList"></ul>
+      </section>
+      <section class = "editor">
+        
+        <div class="editor-header">
+          <input id="titleInput" placeholder="제목"/>
+        </div>
+        <textarea id = "bodyInput" placeholder="오늘 있었던 일을 적어주세요."></textarea>
+        <div class="editor-footer">
+          
+          <select id = "moodSelect">
+            <option value="">기분 선택</option>
+            <option value="   ">☺️좋음</option>
+            <option value="   ">😐보통</option>
+            <option value="   ">☹️별로</option>
+          </select>
+          
+          <buttonid="deleteBtn">삭제</button>
+          <span id="statusText"></span>
+            
+        </div>
+      </section>
+    </div>
+</body>
+</html>
